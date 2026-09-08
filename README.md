@@ -6,7 +6,7 @@ Run the cpp file locally, and you will get a local file strompris_csv, then run 
 
 Electricity prices exhibit unique characteristics compared to traditional financial assets: mean-reversion, strong seasonal patterns, spikes (jump diffusion or extreme volatility), and multi-factor dynamics where short-term shocks behave differently from long-term trends. 
 
-This repository implements a **Two-Factor Arithmetic Model** in C++ to capture these dynamics efficiently via Monte Carlo simulation, outputting granular path data that can be analyzed and visualized using the accompanying Python scripts.
+This repository implements a **Two-Factor Arithmetic Model** in C++ to capture these dynamics efficiently via Monte Carlo simulation, outputting granular path data that can be analyzed and visualized using the  Python script
 
 ---
 
